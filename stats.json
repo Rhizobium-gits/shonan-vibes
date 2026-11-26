@@ -1,0 +1,48 @@
+{
+  "updated": "2026-11-26T14:27:26Z",
+  "product": "Shonan Vibes",
+  "total": 22,
+  "release": 0,
+  "marketplace": 16,
+  "clone": 6,
+  "site": 0,
+  "site_source": 0,
+  "daily": {
+    "2026-11-26": {
+      "total": 22,
+      "release": 0,
+      "marketplace": 16,
+      "clone": 6,
+      "site": 0,
+      "site_source": 0,
+      "at": "2026-11-26T14:27:26Z"
+    }
+  },
+  "clones": {
+    "2026-11-12": {
+      "count": 1,
+      "uniques": 1
+    },
+    "2026-11-13": {
+      "count": 1,
+      "uniques": 1
+    },
+    "2026-11-19": {
+      "count": 1,
+      "uniques": 1
+    },
+    "2026-11-20": {
+      "count": 1,
+      "uniques": 1
+    },
+    "2026-11-23": {
+      "count": 1,
+      "uniques": 1
+    },
+    "2026-11-25": {
+      "count": 1,
+      "uniques": 1
+    }
+  },
+  "releases": []
+}
