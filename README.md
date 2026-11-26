@@ -2,6 +2,8 @@
 
 **One theme. One coastline. One day.**
 
+[![installs](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2FRhizobium-gits%2Fshonan-vibes%2Fstats%2Fstats.json&query=%24.total&label=installs&style=flat&labelColor=0d0d10&color=26262c)](#downloads) [![via auralune.tech](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2FRhizobium-gits%2Fshonan-vibes%2Fstats%2Fstats.json&query=%24.site&label=via%20auralune.tech&style=flat&labelColor=0d0d10&color=e6c56b)](#downloads)
+
 A quiet theme for VS Code that follows the light of the Shonan coast. The colors move with the sun: moonlit navy after midnight, violet and pale pink at dawn, an open blue sky at noon, gold and coral at sunset, then back into the night. The changes are slow enough that you won't see them happen. You'll just notice, now and then, that the light is different.
 
 ![The editor's colors through one day on the Shonan coast, from midnight to midnight](media/screenshots/day-ribbon.png)
@@ -151,6 +153,10 @@ Regenerate the README previews with `npm run previews` (needs Google Chrome; set
    npx vsce publish
    npx ovsx publish shonan-vibes-0.1.0.vsix -p <open-vsx-token>   # optional: Open VSX, for VSCodium and others
    ```
+
+## Downloads
+
+The badges at the top are counted once a day by `scripts/download-stats.py` (GitHub Actions, `.github/workflows/stats.yml`) and kept on the [`stats` branch](https://github.com/Rhizobium-gits/shonan-vibes/tree/stats): installs from the Visual Studio Marketplace plus people who git-cloned this repository. "via auralune.tech" is how many times the install button on [auralune.tech](https://auralune.tech/products/shonan/) sent someone to the Marketplace (part of the installs, not added to them). How they grow, day by day: [chart (English)](https://github.com/Rhizobium-gits/shonan-vibes/blob/stats/downloads-en.svg) · [グラフ（日本語）](https://github.com/Rhizobium-gits/shonan-vibes/blob/stats/downloads-ja.svg).
 
 ## Credits
 
