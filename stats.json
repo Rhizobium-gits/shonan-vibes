@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T06:09:47Z",
+  "updated": "2026-12-10T09:57:42Z",
   "product": "Shonan Vibes",
   "total": 24,
   "release": 0,
@@ -133,6 +133,15 @@
       "site": 0,
       "site_source": 0,
       "at": "2026-12-09T06:09:47Z"
+    },
+    "2026-12-10": {
+      "total": 24,
+      "release": 0,
+      "marketplace": 18,
+      "clone": 6,
+      "site": 0,
+      "site_source": 0,
+      "at": "2026-12-10T09:57:42Z"
     }
   },
   "clones": {
