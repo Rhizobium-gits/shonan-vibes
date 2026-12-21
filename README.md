@@ -1,4 +1,5 @@
-# Shonan Vibes
+# Shonan Vibes <br>
+[Install from here!!](https://marketplace.visualstudio.com/items?itemName=tsubasato.shonan-vibes)
 
 **One theme. One coastline. One day.**
 
